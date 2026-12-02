@@ -2,12 +2,12 @@ class Rectangle:
 
     def __init__(self, length, width):
 
-        self.__length = length
-        self.__width = width
+        self.length = length
+        self.width = width
 
     def area(self):
 
-        return self.__length * self.__width
+        return self.length * self.width
 
 
     def __lt__(self, other):
@@ -21,7 +21,9 @@ class Rectangle:
 
 
 rect1 = Rectangle(4, 5)
-rect2 = Rectangle(6, 7) 
+rect2 = Rectangle(6, 7)
+print("Rectangle of r1:",rect1.area())
+print("Rectangle of r2:",rect2.area())
 if rect1 < rect2:
     print("Rectangle 1 has a smaller area than Rectangle 2.")
 else:
