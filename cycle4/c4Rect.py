@@ -9,15 +9,9 @@ class Rectangle:
 
         return self.__length * self.__width
 
-
     def __lt__(self, other):
 
-        if isinstance(other, Rectangle):
-
             return self.area() < other.area()
-
-        return NotImplemented
-
 
 
 rect1 = Rectangle(4, 5)
